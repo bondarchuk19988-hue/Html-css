@@ -1,0 +1,187 @@
+header{
+    padding: 10px;
+    justify-content: space-between;
+    display: flex;
+    padding-bottom: 50px;
+}
+body{
+    background-color: lightseagreen;
+}
+.con{
+    width: 700px;
+    height: 200px;
+    gap: 10px;
+    display: grid;
+    grid-template: 
+    "bl bl bl1 bl1 b1 bg bl2 bl2"
+    "bl3 bl3 b2 b3 bb bb b4 b5"
+    "bb2 bb2 bl4 bl4 bb bb bl7 bl7"
+    "bb2 bb2 b6 bg2 bl5 bl5 bl6 bl6"
+    ;
+}
+.bloklong7{
+    width: 200px;
+    height: 100px;
+    grid-area: bl7;
+}
+.bloklong6{
+    width: 200px;
+    height: 100px;
+    grid-area: bl6;
+}
+.bloklong5{
+    width: 200px;
+    height: 100px;
+    grid-area: bl5;
+}
+.blok6{
+    background-color: rgb(52, 72, 185);
+    width: 90px;
+    height: 100px;
+    grid-area: b6;
+}
+.blokbig2{
+    width: 200px;
+    height: 200px;
+    grid-area: bb2;
+}
+.blok3{
+    padding-left: 10px;
+    width: 90px;
+    height: 100px;
+    grid-area: b3;
+}
+.blok4{
+
+    width: 90px;
+    height: 100px;
+    grid-area: b4;
+}
+.blok5{
+    padding-left: 10px;
+    width: 90px;
+    height: 100px;
+    grid-area: b5;
+}
+.bloklong4{
+    width: 200px;
+    height: 100px;
+    grid-area: bl4;
+}
+.bloklong3{
+    width: 200px;
+    height: 100px;
+    grid-area: bl3;
+}
+.bloklong2{
+    width: 200px;
+    height: 100px;
+    grid-area: bl2;
+}
+.blok1{
+    background-color: rgb(52, 72, 185);
+    width: 90px;
+    height: 100px;
+    grid-area: b1;
+}
+.blok2{
+    background-color: rgb(52, 72, 185);
+    width: 90px;
+    height: 100px;
+    grid-area: b2;
+}
+.blokgrup1{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(52, 72, 185);
+    grid-area: bg1;
+    display: grid;
+    grid-template: 
+    "bm   bm1"
+    "bm2  bm3"
+    ;
+}
+.blokgrup2{
+    width: 100px;
+    height: 100px;
+    background-color: rgb(52, 72, 185);
+    grid-area: bg2;
+    display: grid;
+    grid-template: 
+    "bm   bm1"
+    "bm2  bm3"
+    ;
+}
+.bloklong1{
+  
+    width: 200px;
+    height: 100px;
+    grid-area: bl1;
+}
+.blokbig1{
+    width: 200px;
+    height: 200px;
+    grid-area: bb1;
+}
+.blokbig{
+    width: 200px;
+    height: 200px;
+    grid-area: bb;
+}
+.bloklong{
+    width: 200px;
+    height: 100px;
+    grid-area: bl;
+}
+.blokgrup{
+    
+    width: 100px;
+    height: 100px;
+    background-color: rgb(52, 72, 185);
+    grid-area: bg;
+    display: grid;
+    grid-template: 
+    "bm   bm1"
+    "bm2  bm3"
+    ;
+}
+.blokimg{    
+    width: 90px;
+    height: 100px;
+}
+.blokimgbig{
+    width: 200px;
+    height: 210px;
+}
+.blokimglong{
+    width: 200px;
+    height: 100px;
+}
+.blokimgmin{
+    margin: 10px;
+    margin-left: 15px;
+    grid-area: bm;
+    width: 20px;
+    height: 20px;
+}
+.blokimgmin1{
+    margin: 10px;
+    margin-left: 15px;
+    grid-area: bm1;
+    width: 20px;
+    height: 20px;
+}
+.blokimgmin2{
+    margin: 10px;
+    margin-left: 15px;
+    grid-area: bm2;
+    width: 20px;
+    height: 20px;
+}
+.blokimgmin3{
+    margin: 10px;
+    margin-left: 15px;
+    grid-area: bm3;
+    width: 20px;
+    height: 20px;
+}
